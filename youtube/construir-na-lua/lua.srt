@@ -1,0 +1,453 @@
+1
+00:00:00,054 --> 00:00:04,005
+Se você construísse uma casa
+normal na Lua, ela não ia desabar.
+
+2
+00:00:04,249 --> 00:00:06,514
+Ia explodir. De dentro pra fora.
+
+3
+00:00:06,808 --> 00:00:10,283
+Porque lá o maior esforço
+na estrutura não é o peso.
+
+4
+00:00:10,303 --> 00:00:12,287
+É o ar que você respira.
+
+5
+00:00:12,561 --> 00:00:17,666
+E esse é só o primeiro de 5 problemas
+que a engenharia civil precisa resolver
+
+6
+00:00:17,686 --> 00:00:19,477
+antes de alguém morar lá.
+
+7
+00:00:19,701 --> 00:00:24,185
+O último é o que mais me incomoda,
+como engenheiro de fundações.
+
+8
+00:00:24,449 --> 00:00:28,144
+E o primeiro pouso está marcado pra 2028.
+
+9
+00:00:29,587 --> 00:00:34,992
+Aqui na Terra, o piso de uma casa é
+calculado pra carregar uns 150 quilos por
+
+10
+00:00:35,012 --> 00:00:36,098
+metro quadrado.
+
+11
+00:00:36,332 --> 00:00:41,242
+Na Lua não tem atmosfera. Pra você
+respirar, a casa precisa ser fechada e
+
+12
+00:00:41,262 --> 00:00:42,262
+cheia de ar.
+
+13
+00:00:42,496 --> 00:00:46,756
+E o ar, na pressão que a gente respira
+aqui, empurra cada metro quadrado de
+
+14
+00:00:46,776 --> 00:00:49,434
+parede com 10 toneladas. Pra fora.
+
+15
+00:00:49,698 --> 00:00:52,478
+Parede de tijolo aguenta ser apertada.
+
+16
+00:00:52,498 --> 00:00:54,197
+Não aguenta ser esticada.
+
+17
+00:00:54,471 --> 00:00:57,426
+Por isso as casas da Lua
+não vão parecer casas.
+
+18
+00:00:57,446 --> 00:01:01,551
+Vão parecer balões: cilindros e
+cúpulas, as formas que seguram melhor a
+
+19
+00:01:01,571 --> 00:01:02,283
+pressão.
+
+20
+00:01:02,579 --> 00:01:05,505
+Só que um balão não
+protege do que vem de cima.
+
+21
+00:01:06,979 --> 00:01:11,833
+Sem ar e sem campo magnético, a
+radiação do espaço chega direto no chão.
+
+22
+00:01:12,107 --> 00:01:17,892
+Em 2019, uma sonda chinesa mediu isso
+pela primeira vez na superfície: cerca
+
+23
+00:01:17,912 --> 00:01:20,013
+de 200 vezes mais do que aqui.
+
+24
+00:01:20,227 --> 00:01:24,382
+E ainda chovem micrometeoritos,
+grãos menores que areia, a dezenas de
+
+25
+00:01:24,402 --> 00:01:25,942
+quilômetros por segundo.
+
+26
+00:01:26,195 --> 00:01:29,578
+A solução é bem de
+engenheiro civil: enterrar.
+
+27
+00:01:29,823 --> 00:01:34,653
+Os estudos falam em cobrir o abrigo com
+algo perto de 2 metros do próprio solo
+
+28
+00:01:34,673 --> 00:01:35,352
+lunar.
+
+29
+00:01:35,606 --> 00:01:40,596
+E aqui vem a surpresa. Mesmo com 2 metros
+de terra em cima, o peso não segura
+
+30
+00:01:40,616 --> 00:01:41,729
+o ar de dentro.
+
+31
+00:01:41,963 --> 00:01:46,080
+Lá tudo pesa 1/6. A cúpula
+continua querendo estourar.
+
+32
+00:01:46,333 --> 00:01:48,806
+Então, de que material se faz isso?
+
+33
+00:01:50,296 --> 00:01:52,067
+Levar da Terra não dá.
+
+34
+00:01:52,351 --> 00:01:57,156
+O preço de tabela de uma empresa
+americana pra entregar carga na Lua é de
+
+35
+00:01:57,176 --> 00:02:00,035
+US$ 1,2 milhão por quilo.
+
+36
+00:02:00,269 --> 00:02:03,985
+Um saco de cimento sairia
+por US$ 60 milhões.
+
+37
+00:02:04,238 --> 00:02:09,333
+E nem adiantaria: concreto precisa de
+água, e no vácuo a água vai embora antes
+
+38
+00:02:09,353 --> 00:02:11,322
+de o cimento endurecer direito.
+
+39
+00:02:11,576 --> 00:02:15,981
+Então o material tem que ser o que já
+está lá: o regolito, a poeira que cobre
+
+40
+00:02:16,001 --> 00:02:17,020
+a Lua inteira.
+
+41
+00:02:17,304 --> 00:02:19,740
+A ideia é derreter essa poeira.
+
+42
+00:02:20,004 --> 00:02:24,514
+Na Europa, um laser fundiu poeira lunar
+simulada em peças que se encaixam,
+
+43
+00:02:24,534 --> 00:02:26,211
+igual piso de calçada.
+
+44
+00:02:26,455 --> 00:02:32,660
+A NASA pagou US$ 57 milhões a uma
+empresa de impressão 3D pra imprimir com
+
+45
+00:02:32,680 --> 00:02:34,096
+regolito derretido.
+
+46
+00:02:34,350 --> 00:02:39,175
+E a China deixou tijolos desse tipo 1 ano
+do lado de fora da estação espacial.
+
+47
+00:02:39,195 --> 00:02:40,575
+Voltaram inteiros.
+
+48
+00:02:40,897 --> 00:02:42,472
+Só tem um detalhe.
+
+49
+00:02:43,969 --> 00:02:47,322
+Essa poeira também é o
+pior inimigo da obra.
+
+50
+00:02:47,616 --> 00:02:50,391
+Na Terra, vento e água
+arredondam os grãos.
+
+51
+00:02:50,411 --> 00:02:52,391
+Na Lua não tem nenhum dos dois.
+
+52
+00:02:52,685 --> 00:02:55,960
+Cada grão é um caco de vidro microscópico.
+
+53
+00:02:55,980 --> 00:02:59,145
+E ainda gruda em tudo por
+eletricidade estática.
+
+54
+00:02:59,409 --> 00:03:03,168
+Nas missões Apollo, ela riscou
+visores e travou zíperes.
+
+55
+00:03:03,452 --> 00:03:07,907
+Depois de 8 horas na Lua, os trajes
+estavam mais gastos que os de treino
+
+56
+00:03:07,927 --> 00:03:09,088
+depois de 100.
+
+57
+00:03:09,332 --> 00:03:11,789
+Agora imagina isso numa escavadeira.
+
+58
+00:03:12,063 --> 00:03:18,078
+E tem a temperatura: perto do equador,
+120 graus de dia e 130 negativos à
+
+59
+00:03:18,098 --> 00:03:18,762
+noite.
+
+60
+00:03:19,046 --> 00:03:23,902
+E a noite dura 2 semanas. Todo
+material estica e encolhe sem parar.
+
+61
+00:03:24,176 --> 00:03:26,527
+E o chão também não fica quieto.
+
+62
+00:03:28,032 --> 00:03:29,232
+A Lua treme.
+
+63
+00:03:29,546 --> 00:03:34,301
+Os sismógrafos deixados pelos astronautas
+registraram tremores de magnitude
+
+64
+00:03:34,321 --> 00:03:35,737
+até 5,5.
+
+65
+00:03:35,995 --> 00:03:39,041
+Aqui, um tremor desses
+passa em menos de 1 minuto.
+
+66
+00:03:39,330 --> 00:03:43,740
+Lá, sem água nas rochas pra amortecer,
+o chão continuou vibrando por mais de
+
+67
+00:03:43,760 --> 00:03:44,843
+10 minutos.
+
+68
+00:03:45,117 --> 00:03:48,577
+Pra uma estrutura cheia
+de ar, o risco não é cair.
+
+69
+00:03:48,597 --> 00:03:50,307
+É trincar e vazar.
+
+70
+00:03:50,541 --> 00:03:52,766
+Tudo isso tem solução no papel.
+
+71
+00:03:52,801 --> 00:03:55,121
+O que me incomoda é outra coisa.
+
+72
+00:03:56,595 --> 00:04:01,494
+Eu projeto fundações. E do meu escritório
+nenhuma fundação sai sem sondagem.
+
+73
+00:04:01,748 --> 00:04:07,023
+É um ensaio simples: um peso bate num
+tubo, e a gente conta quantos golpes ele
+
+74
+00:04:07,043 --> 00:04:09,516
+precisa pra descer 30 centímetros.
+
+75
+00:04:09,800 --> 00:04:12,250
+Com esse número eu calculo a fundação.
+
+76
+00:04:12,345 --> 00:04:14,241
+Sem ele, eu estaria chutando.
+
+77
+00:04:14,510 --> 00:04:17,380
+Sabe quanta sondagem a gente tem da Lua?
+
+78
+00:04:17,400 --> 00:04:19,770
+Um punhado de pontos das missões Apollo.
+
+79
+00:04:20,004 --> 00:04:22,845
+O furo mais fundo chegou a uns 3 metros.
+
+80
+00:04:23,110 --> 00:04:28,265
+E pra cravar um tubo 70 centímetros,
+os astronautas precisaram de umas 50
+
+81
+00:04:28,285 --> 00:04:29,343
+marteladas.
+
+82
+00:04:29,627 --> 00:04:34,627
+Isso me diz que, debaixo de um palmo de
+poeira fofa, o solo é muito compacto.
+
+83
+00:04:34,647 --> 00:04:36,450
+Ótimo pra fundação rasa.
+
+84
+00:04:36,714 --> 00:04:40,387
+Só que todos esses pontos
+ficam na faixa central da Lua.
+
+85
+00:04:40,651 --> 00:04:44,939
+A base vai ser no polo sul, onde
+nenhum astronauta cravou um tubo.
+
+86
+00:04:45,193 --> 00:04:49,748
+Na Terra ou na Lua, a regra é a
+mesma: primeiro se investiga o solo.
+
+87
+00:04:49,768 --> 00:04:51,128
+Depois se projeta.
+
+88
+00:04:52,602 --> 00:04:54,657
+Então, dá pra construir na Lua?
+
+89
+00:04:54,707 --> 00:04:55,225
+Dá.
+
+90
+00:04:55,510 --> 00:04:58,693
+Mas não vai ser uma
+cidade, e não vai ser logo.
+
+91
+00:04:58,966 --> 00:05:04,846
+O plano da NASA é pousar em 2028 e só
+começar a montar uma base permanente a
+
+92
+00:05:04,866 --> 00:05:06,949
+partir de 2032.
+
+93
+00:05:07,243 --> 00:05:09,892
+A China fala em 2035.
+
+94
+00:05:10,146 --> 00:05:14,353
+O Brasil assinou o acordo do
+programa americano em 2021.
+
+95
+00:05:14,567 --> 00:05:18,152
+E a primeira obra provavelmente
+nem vai ser uma casa.
+
+96
+00:05:18,172 --> 00:05:21,455
+Vai ser uma pista de pouso,
+pra poeira parar de voar.
+
+97
+00:05:21,739 --> 00:05:26,039
+Depois, cúpulas enterradas, feitas de
+poeira derretida, que trabalham como
+
+98
+00:05:26,059 --> 00:05:27,786
+balão e não como parede.
+
+99
+00:05:28,020 --> 00:05:30,245
+A engenharia civil vai pra Lua.
+
+100
+00:05:30,315 --> 00:05:32,119
+Só que de cabeça pra baixo.
+
+101
+00:05:32,373 --> 00:05:35,907
+Se inscreve e me conta nos
+comentários: você moraria lá?
+

@@ -1,0 +1,284 @@
+{
+ "voz": "pm_alex",
+ "vel": 1.0,
+ "pausa": 0.28,
+ "falas": [
+  {
+   "id": "c0_0",
+   "texto": "Se você construísse uma casa normal na Lua, ela não ia desabar."
+  },
+  {
+   "id": "c0_1",
+   "texto": "Ia explodir. De dentro pra fora."
+  },
+  {
+   "id": "c0_2",
+   "texto": "Porque lá o maior esforço na estrutura não é o peso. É o ar que você respira."
+  },
+  {
+   "id": "c0_3",
+   "texto": "E esse é só o primeiro de 5 problemas que a engenharia civil precisa resolver antes de alguém morar lá."
+  },
+  {
+   "id": "c0_4",
+   "texto": "O último é o que mais me incomoda, como engenheiro de fundações."
+  },
+  {
+   "id": "c0_5",
+   "texto": "E o primeiro pouso está marcado pra 2028."
+  },
+  {
+   "silencio": 1.2
+  },
+  {
+   "id": "c1_0",
+   "texto": "Aqui na Terra, o piso de uma casa é calculado pra carregar uns 150 quilos por metro quadrado."
+  },
+  {
+   "id": "c1_1",
+   "texto": "Na Lua não tem atmosfera. Pra você respirar, a casa precisa ser fechada e cheia de ar."
+  },
+  {
+   "id": "c1_2",
+   "texto": "E o ar, na pressão que a gente respira aqui, empurra cada metro quadrado de parede com 10 toneladas. Pra fora."
+  },
+  {
+   "id": "c1_3",
+   "texto": "Parede de tijolo aguenta ser apertada. Não aguenta ser esticada."
+  },
+  {
+   "id": "c1_4",
+   "texto": "Por isso as casas da Lua não vão parecer casas. Vão parecer balões: cilindros e cúpulas, as formas que seguram melhor a pressão."
+  },
+  {
+   "id": "c1_5",
+   "texto": "Só que um balão não protege do que vem de cima."
+  },
+  {
+   "silencio": 1.2
+  },
+  {
+   "id": "c2_0",
+   "texto": "Sem ar e sem campo magnético, a radiação do espaço chega direto no chão."
+  },
+  {
+   "id": "c2_1",
+   "texto": "Em 2019, uma sonda chinesa mediu isso pela primeira vez na superfície: cerca de {200 vezes|duzentas vezes} mais do que aqui."
+  },
+  {
+   "id": "c2_2",
+   "texto": "E ainda chovem micrometeoritos, grãos menores que areia, a dezenas de quilômetros por segundo."
+  },
+  {
+   "id": "c2_3",
+   "texto": "A solução é bem de engenheiro civil: enterrar."
+  },
+  {
+   "id": "c2_4",
+   "texto": "Os estudos falam em cobrir o abrigo com algo perto de 2 metros do próprio solo lunar."
+  },
+  {
+   "id": "c2_5",
+   "texto": "E aqui vem a surpresa. Mesmo com 2 metros de terra em cima, o peso não segura o ar de dentro."
+  },
+  {
+   "id": "c2_6",
+   "texto": "Lá tudo pesa {1/6.|um sexto.} A cúpula continua querendo estourar."
+  },
+  {
+   "id": "c2_7",
+   "texto": "Então, de que material se faz isso?"
+  },
+  {
+   "silencio": 1.2
+  },
+  {
+   "id": "c3_0",
+   "texto": "Levar da Terra não dá."
+  },
+  {
+   "id": "c3_1",
+   "texto": "O preço de tabela de uma empresa americana pra entregar carga na Lua é de {US$ 1,2 milhão|um milhão e duzentos mil dólares} por quilo."
+  },
+  {
+   "id": "c3_2",
+   "texto": "Um saco de cimento sairia por {US$ 60 milhões.|sessenta milhões de dólares.}"
+  },
+  {
+   "id": "c3_3",
+   "texto": "E nem adiantaria: concreto precisa de água, e no vácuo a água vai embora antes de o cimento endurecer direito."
+  },
+  {
+   "id": "c3_4",
+   "texto": "Então o material tem que ser o que já está lá: o regolito, a poeira que cobre a Lua inteira."
+  },
+  {
+   "id": "c3_5",
+   "texto": "A ideia é derreter essa poeira."
+  },
+  {
+   "id": "c3_6",
+   "texto": "Na Europa, um laser fundiu poeira lunar simulada em peças que se encaixam, igual piso de calçada."
+  },
+  {
+   "id": "c3_7",
+   "texto": "A NASA pagou {US$ 57 milhões|cinquenta e sete milhões de dólares} a uma empresa de impressão {3D|três dê} pra imprimir com regolito derretido."
+  },
+  {
+   "id": "c3_8",
+   "texto": "E a China deixou tijolos desse tipo {1 ano|um ano} do lado de fora da estação espacial. Voltaram inteiros."
+  },
+  {
+   "id": "c3_9",
+   "texto": "Só tem um detalhe."
+  },
+  {
+   "silencio": 1.2
+  },
+  {
+   "id": "c4_0",
+   "texto": "Essa poeira também é o pior inimigo da obra."
+  },
+  {
+   "id": "c4_1",
+   "texto": "Na Terra, vento e água arredondam os grãos. Na Lua não tem nenhum dos dois."
+  },
+  {
+   "id": "c4_2",
+   "texto": "Cada grão é um caco de vidro microscópico. E ainda gruda em tudo por eletricidade estática."
+  },
+  {
+   "id": "c4_3",
+   "texto": "Nas missões Apollo, ela riscou visores e travou zíperes."
+  },
+  {
+   "id": "c4_4",
+   "texto": "Depois de {8 horas|oito horas} na Lua, os trajes estavam mais gastos que os de treino depois de {100.|cem.}"
+  },
+  {
+   "id": "c4_5",
+   "texto": "Agora imagina isso numa escavadeira."
+  },
+  {
+   "id": "c4_6",
+   "texto": "E tem a temperatura: perto do equador, 120 graus de dia e 130 negativos à noite."
+  },
+  {
+   "id": "c4_7",
+   "texto": "E a noite dura {2 semanas.|duas semanas.} Todo material estica e encolhe sem parar."
+  },
+  {
+   "id": "c4_8",
+   "texto": "E o chão também não fica quieto."
+  },
+  {
+   "silencio": 1.2
+  },
+  {
+   "id": "c5_0",
+   "texto": "A Lua treme."
+  },
+  {
+   "id": "c5_1",
+   "texto": "Os sismógrafos deixados pelos astronautas registraram tremores de magnitude até {5,5.|cinco e meio.}"
+  },
+  {
+   "id": "c5_2",
+   "texto": "Aqui, um tremor desses passa em menos de {1 minuto.|um minuto.}"
+  },
+  {
+   "id": "c5_3",
+   "texto": "Lá, sem água nas rochas pra amortecer, o chão continuou vibrando por mais de 10 minutos."
+  },
+  {
+   "id": "c5_4",
+   "texto": "Pra uma estrutura cheia de ar, o risco não é cair. É trincar e vazar."
+  },
+  {
+   "id": "c5_5",
+   "texto": "Tudo isso tem solução no papel. O que me incomoda é outra coisa."
+  },
+  {
+   "silencio": 1.2
+  },
+  {
+   "id": "c6_0",
+   "texto": "Eu projeto fundações. E do meu escritório nenhuma fundação sai sem sondagem."
+  },
+  {
+   "id": "c6_1",
+   "texto": "É um ensaio simples: um peso bate num tubo, e a gente conta quantos golpes ele precisa pra descer 30 centímetros."
+  },
+  {
+   "id": "c6_2",
+   "texto": "Com esse número eu calculo a fundação. Sem ele, eu estaria chutando."
+  },
+  {
+   "id": "c6_3",
+   "texto": "Sabe quanta sondagem a gente tem da Lua? Um punhado de pontos das missões Apollo."
+  },
+  {
+   "id": "c6_4",
+   "texto": "O furo mais fundo chegou a uns 3 metros."
+  },
+  {
+   "id": "c6_5",
+   "texto": "E pra cravar um tubo 70 centímetros, os astronautas precisaram de umas 50 marteladas."
+  },
+  {
+   "id": "c6_6",
+   "texto": "Isso me diz que, debaixo de um palmo de poeira fofa, o solo é muito compacto. Ótimo pra fundação rasa."
+  },
+  {
+   "id": "c6_7",
+   "texto": "Só que todos esses pontos ficam na faixa central da Lua."
+  },
+  {
+   "id": "c6_8",
+   "texto": "A base vai ser no polo sul, onde nenhum astronauta cravou um tubo."
+  },
+  {
+   "id": "c6_9",
+   "texto": "Na Terra ou na Lua, a regra é a mesma: primeiro se investiga o solo. Depois se projeta."
+  },
+  {
+   "silencio": 1.2
+  },
+  {
+   "id": "c7_0",
+   "texto": "Então, dá pra construir na Lua? Dá."
+  },
+  {
+   "id": "c7_1",
+   "texto": "Mas não vai ser uma cidade, e não vai ser logo."
+  },
+  {
+   "id": "c7_2",
+   "texto": "O plano da NASA é pousar em 2028 e só começar a montar uma base permanente a partir de 2032."
+  },
+  {
+   "id": "c7_3",
+   "texto": "A China fala em 2035."
+  },
+  {
+   "id": "c7_4",
+   "texto": "O Brasil assinou o acordo do programa americano em 2021."
+  },
+  {
+   "id": "c7_5",
+   "texto": "E a primeira obra provavelmente nem vai ser uma casa. Vai ser uma pista de pouso, pra poeira parar de voar."
+  },
+  {
+   "id": "c7_6",
+   "texto": "Depois, cúpulas enterradas, feitas de poeira derretida, que trabalham como balão e não como parede."
+  },
+  {
+   "id": "c7_7",
+   "texto": "A engenharia civil vai pra Lua. Só que de cabeça pra baixo."
+  },
+  {
+   "id": "c7_8",
+   "texto": "Se inscreve e me conta nos comentários: você moraria lá?"
+  }
+ ]
+}
