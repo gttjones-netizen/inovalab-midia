@@ -1,0 +1,10 @@
+{"voz":"pm_alex","vel":1.2,"pausa":0.08,"falas":[
+{"id":"S1","texto":"Furaram essa viga-parede no caminho da força!","pausa":0.12},
+{"id":"S2","texto":"Por dentro, em 3 fases."},
+{"id":"S3","texto":"Fase 1: a carga não desce reto. Corre em diagonal pros apoios: as bielas."},
+{"id":"S4","texto":"Fase 2: as bielas empurram os apoios pra fora. O tirante amarra, embaixo."},
+{"id":"S5","texto":"Aí vem o furo. A biela perde o caminho e o canto rasga!","pausa":0.2},
+{"id":"S6","texto":"Fase 3: a força desvia do furo. Todo desvio puxa. Aí vai tirante em volta."},
+{"id":"S7","texto":"A conta? Monta a treliça, acha a força de cada barra. Tirante vira aço, biela confere o concreto."},
+{"id":"S8","texto":"Furo se calcula antes.","pausa":0.35}
+]}
