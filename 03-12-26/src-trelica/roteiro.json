@@ -1,0 +1,8 @@
+{"voz":"pm_alex","vel":1.2,"pausa":0.1,"falas":[
+{"id":"S1","texto":"Essa treliça tá brigando por dentro!","pausa":0.12},
+{"id":"S2","texto":"Em cima, a carga aperta: compressão."},
+{"id":"S3","texto":"Embaixo, estica: tração."},
+{"id":"S4","texto":"Diagonal puxa, montante empurra,","pausa":0.04},
+{"id":"S5","texto":"e a força desce em zigue-zague até os apoios."},
+{"id":"S6","texto":"Tira uma barra... e o caminho acaba.","vel":1.15}
+]}
