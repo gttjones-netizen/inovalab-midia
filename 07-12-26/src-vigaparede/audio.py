@@ -1,8 +1,10 @@
 import numpy as np, soundfile as sf, subprocess, random
-from vp import CUTS, IMPACTS, D, SIGNS
+from vp import CUTS, IMPACTS, DN, SIGNS, warp
+D=DN
+I=lambda x: warp(x, True)
+CUTS=[I(x) for x in CUTS]; IMPACTS=[I(x) for x in IMPACTS]; SIGNS=[(I(q[0]),) for q in SIGNS]
 SR=44100; N=int(D*SR); t=np.arange(N)/SR
-subprocess.run("ffmpeg -loglevel error -y -i narr/narracao.wav -af atempo=1.03 -ar 44100 -ac 1 narr103.wav",shell=True,check=True)
-nar,_=sf.read("narr103.wav",dtype="float32"); nar=np.pad(nar,(0,max(0,N-len(nar))))[:N]
+nar,_=sf.read("el_cut.wav",dtype="float32"); nar=nar/np.abs(nar).max()*0.89; nar=np.pad(nar,(0,max(0,N-len(nar))))[:N]
 mix=nar.copy()
 def add(sig,t0,vol=1.0):
     i=int(t0*SR)
@@ -46,9 +48,9 @@ al=np.sign(np.sin(2*np.pi*(660+220*np.sign(np.sin(2*np.pi*8*t[:int(0.3*SR)])))*t
 add(al,0,0.10); add(whoosh(),0.0,0.2)
 for c in CUTS: add(whoosh(),c-0.18,0.2)
 for i_ in IMPACTS: add(impact(),i_,0.5)
-add(crack(),0.36,0.3); add(crack(),16.3,0.35); add(crack(),16.54,0.4)
-add(riser(),13.6,0.22); add(riser(0.9),27.95,0.2)
+add(crack(),0.36,0.3); add(crack(),I(16.3),0.35); add(crack(),I(16.54),0.4)
+add(riser(),I(14.37)-0.77,0.22); add(riser(0.9),I(27.95),0.2)
 for (t0,*_r) in SIGNS: add(pop(),t0,0.5)
-add(pop(),16.5,0.5); add(pop(),27.95,0.5)
-for tb in (6.6,12.2,17.9,20.5,20.85,21.2,21.55,25.3,26.4): add(blip(990),tb,0.12)
+add(pop(),I(16.5),0.5); add(pop(),I(27.95),0.5)
+for tb in (6.6,12.2,17.9,20.5,20.85,21.2,21.55,25.3,26.4): add(blip(990),I(tb),0.12)
 sf.write("mix.wav",mix.astype(np.float32),SR)

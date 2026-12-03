@@ -6,9 +6,17 @@ from PIL import Image, ImageDraw, ImageFont
 W, H, PX, FPS = 1080, 1920, 4, 30
 LW, LH = W // PX, H // PX
 CX, CY = 135, 250
-F = 1 / 1.03                      # narração acelerada 3%
+F = 1.0
 D = 29.6
-NF = int(D * FPS)
+DN = 30.0
+NF = int(DN * FPS)
+ANC = [(0,0),(4.55,4.72),(6.3,6.6),(9.48,9.15),(10.3,10.3),(12.9,12.2),(14.87,14.37),(15.4,14.9),(17.35,16.54),(17.96,17.4),(19.75,19.3),(21.2,20.5),(22.85,22.1),(25.6,25.3),(26.8,26.4),(28.3,27.9),(30.0,29.6)]
+def warp(t, inv=False):
+    a, b = (1, 0) if inv else (0, 1)
+    for i in range(len(ANC) - 1):
+        p, q = ANC[i], ANC[i + 1]
+        if p[a] <= t <= q[a]: return p[b] + (q[b] - p[b]) * (t - p[a]) / (q[a] - p[a])
+    return ANC[-1][b]
 FONT = "/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf"
 _fc = {}
 def font(sz, wg=800):
@@ -17,7 +25,7 @@ def font(sz, wg=800):
         f = ImageFont.truetype(FONT, sz); f.set_variation_by_axes([wg]); _fc[k] = f
     return _fc[k]
 
-TP = json.load(open("narr/tempos.json"))
+TP = json.load(open("el_words.json"))
 WORDS = [dict(w=p["w"], s=p["start"] * F, e=p["end"] * F, f=p["fala"]) for p in TP["palavras"]]
 
 BLUE, ORANGE, RED, GREEN, YEL = (70, 150, 255), (255, 150, 40), (240, 50, 50), (70, 220, 90), (245, 190, 45)
@@ -310,9 +318,9 @@ BLOCKS.append(cur)
 def otext(d, xy, s, f, fill, sw=6, anchor="mm"):
     d.text(xy, s, font=f, fill=fill, stroke_width=sw, stroke_fill=(0, 0, 0), anchor=anchor)
 
-HIDE = [(16.45, 18.0)]
+HIDE = []
 def legend(d, t):
-    if any(a <= t < b for a, b in HIDE) or t > D - 0.6: return
+    if any(a <= t < b for a, b in HIDE): return
     for bi, b in enumerate(BLOCKS):
         end = BLOCKS[bi + 1][0]["s"] if bi + 1 < len(BLOCKS) else b[-1]["e"] + 0.3
         if b[0]["s"] - 0.03 <= t < min(end, b[-1]["e"] + 0.6):
@@ -362,7 +370,7 @@ TJ = json.load(open("tarja.json")) if os.path.exists("tarja.json") else None
 if TJ is None:
     TJ = dict(estilo=secrets.choice("ABCDEFG"), dur=secrets.choice([1.5, 2.5, 3.5])); json.dump(TJ, open("tarja.json", "w"))
 def tarja_img(nchar=None):
-    t1, t2 = "O FURO NO CAMINHO DA FORÇA", "viga-parede em 3 fases"
+    t1, t2 = "O FURO NO CAMINHO DA FORÇA", "viga-parede por dentro"
     if nchar is not None: t1 = t1[:nchar]
     im = Image.new("RGBA", (900, 170), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rectangle([0, 0, 899, 169], fill=(10, 12, 16, 220))
@@ -399,10 +407,10 @@ def cta(d, t):
         otext(d, (W / 2, 492), "pra quem vai furar uma viga", font(54, 800), (255, 255, 255), 6)
 
 def frame(t):
-    c = cam(t); st = state(t)
-    fr = render_scene(t, c, st).resize((W, H), Image.NEAREST)
+    tw = warp(t); c = cam(tw); st = state(tw)
+    fr = render_scene(tw, c, st).resize((W, H), Image.NEAREST)
     d = ImageDraw.Draw(fr, "RGBA")
-    labels(d, c, t); signs(d, t); legend(d, t); cta(d, t); tarja(fr, t)
+    labels(d, c, tw); signs(d, tw); legend(d, t); cta(d, tw); tarja(fr, t)
     return fr
 
 def capa():
@@ -425,16 +433,16 @@ def capa():
     f1 = font(112, 900); w1, w2 = td.textlength("FURO ", font=f1), td.textlength("NA BIELA?", font=f1); x0 = 650 - (w1 + w2) / 2
     td.text((x0, 105), "FURO ", font=f1, fill=(255, 255, 255), stroke_width=10, stroke_fill=(0, 0, 0), anchor="lm")
     td.text((x0 + w1, 105), "NA BIELA?", font=f1, fill=(245, 190, 45), stroke_width=10, stroke_fill=(0, 0, 0), anchor="lm")
-    td.text((650, 240), "VIGA-PAREDE EM 3 FASES", font=font(72, 900), fill=(245, 190, 45), stroke_width=8, stroke_fill=(0, 0, 0), anchor="mm")
+    td.text((650, 240), "VIGA-PAREDE POR DENTRO", font=font(72, 900), fill=(245, 190, 45), stroke_width=8, stroke_fill=(0, 0, 0), anchor="mm")
     tj = tj.rotate(4, expand=True, resample=Image.BICUBIC); im.paste(tj, (int(540 - tj.width / 2), int(760 - tj.height / 2)), tj)
     im.save("capa.png"); return im
 
 if __name__ == "__main__":
     mode = sys.argv[1]
     if mode == "sheet":
-        ts = [0.0, 0.2, 0.45, 1.5, 3.2, 5.6, 7.0, 8.5, 10.8, 12.9, 13.9, 14.45, 15.6, 16.7, 18.4, 19.9, 21.5, 23.0, 24.4, 25.8, 27.0, 28.3, 28.95, 29.3, D - 0.3, D - 0.04]
-        sh = Image.new("RGB", (270 * 9, 480 * 3))
-        for i, t in enumerate(ts): sh.paste(frame(t).resize((270, 480)), ((i % 9) * 270, (i // 9) * 480))
+        ts = [0.0, 0.5, 3.3, 5.6, 7.5, 9.6, 11.0, 13.5, 14.95, 15.8, 17.5, 18.6, 20.3, 22.0, 23.2, 24.5, 26.0, 27.3, 28.7, 29.3, 29.7, DN - 0.04]
+        sh = Image.new("RGB", (270 * 11, 480 * 2))
+        for i, t in enumerate(ts): sh.paste(frame(t).resize((270, 480)), ((i % 11) * 270, (i // 11) * 480))
         sh.save("sheet.png"); capa().resize((405, 720)).save("capa_small.png"); print(TJ)
     elif mode == "one":
         frame(float(sys.argv[2])).save("one.png")
