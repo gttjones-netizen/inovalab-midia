@@ -466,10 +466,10 @@ def capa():
     d.polygon(tri, fill=RED + (255,), outline=(0, 0, 0, 255), width=8)
     tj = Image.new("RGBA", (1300, 330), (0, 0, 0, 0)); td = ImageDraw.Draw(tj)
     td.rectangle([0, 0, 1300, 330], fill=(10, 12, 16, 235))
-    f1 = font(150, 900); w1, w2 = td.textlength("1 M = ", font=f1), td.textlength("15 M?", font=f1); x0 = 650 - (w1 + w2) / 2
-    td.text((x0, 105), "1 M = ", font=f1, fill=(255, 255, 255), stroke_width=10, stroke_fill=(0, 0, 0), anchor="lm")
-    td.text((x0 + w1, 105), "15 M?", font=f1, fill=(245, 190, 45), stroke_width=10, stroke_fill=(0, 0, 0), anchor="lm")
-    td.text((650, 240), "SONDAGEM SPT", font=font(92, 900), fill=(245, 190, 45), stroke_width=8, stroke_fill=(0, 0, 0), anchor="mm")
+    sz = 150
+    while td.textlength("O SOLO DO BRASIL", font=font(sz, 900)) > 930: sz -= 2
+    td.text((650, 95), "O SOLO DO BRASIL", font=font(sz, 900), fill=(255, 255, 255), stroke_width=9, stroke_fill=(0, 0, 0), anchor="mm")
+    td.text((650, 228), "ENGANA", font=font(150, 900), fill=(245, 190, 45), stroke_width=10, stroke_fill=(0, 0, 0), anchor="mm")
     tj = tj.rotate(4, expand=True, resample=Image.BICUBIC); im.paste(tj, (int(540 - tj.width / 2), int(760 - tj.height / 2)), tj)
     im.save("capa.png"); return im
 
