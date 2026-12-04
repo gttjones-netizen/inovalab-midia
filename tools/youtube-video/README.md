@@ -11,6 +11,7 @@ Usado pela skill `/youtube-video`. Referência aprovada: **"A Torre de Pisa deve
 | `render.py` | cartões de capítulo, rótulos, câmera, marca d'água | reaproveitar |
 | `mixer.py` | **mixagem v2**: SFX normalizados abaixo da voz + ducking | reaproveitar |
 | `audio.py` | exemplo de uso do mixer (eventos de Pisa) | reescrever os eventos |
-| `thumbs.py` | 3 thumbs 1280×720 | reescrever |
+| `thumbs.py` | 3 thumbs 1280×720 (estilo antigo, texto à esquerda) | não usar como modelo |
+| `thumb_kit.py` | **thumb "rosto + gancho"**: rosto gigante do Bloquinho, título em 2 linhas, cena ao fundo | reaproveitar; exemplo em `youtube/pedra-liquida/src/thumbs.py` |
 
 Render: `python3 align.py` → `python3 render.py sheet 5,60,200 sheet.png` (conferir) → `python3 render.py run 0 400 part1.mp4` e `400 FIM part2.mp4` em paralelo → `python3 audio.py` → juntar + `loudnorm=I=-14:TP=-1`.
